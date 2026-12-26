@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <title data-en="Kelwin Zambarda | Java Backend Developer" data-es="Kelwin Zambarda | Desarrollador backend Java">Kelwin Zambarda | Desenvolvedor Backend Java</title>
+  <meta name="description" content="Portfólio de Kelwin Zambarda, desenvolvedor backend Java em Caxias do Sul. Projetos com Spring Boot, PostgreSQL, IA e automação." data-en-content="Portfolio of Kelwin Zambarda, a Java backend developer based in Caxias do Sul, Brazil. Projects with Spring Boot, PostgreSQL, AI and automation." data-es-content="Portafolio de Kelwin Zambarda, desarrollador backend Java en Caxias do Sul, Brasil. Proyectos con Spring Boot, PostgreSQL, IA y automatización.">
+  <meta property="og:title" content="Kelwin Zambarda | Desenvolvedor Backend Java" data-en-content="Kelwin Zambarda | Java Backend Developer" data-es-content="Kelwin Zambarda | Desarrollador backend Java">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Do FinGuardian AI, 2º lugar no hackathon ONE, ao sistema para um projeto social de jiu-jítsu. Conheça meu trabalho." data-en-content="Explore my work, from FinGuardian AI, the runner-up at the ONE hackathon, to an app for a community jiu-jitsu program." data-es-content="Descubre mis proyectos, desde FinGuardian AI, segundo puesto en el hackathon ONE, hasta una aplicación para un proyecto social de jiu-jitsu.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/oswald-bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/kelwin.webp" as="image">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo" data-en="Skip to content" data-es="Saltar al contenido">Pular para o conteúdo</a>
+  <!-- Ícones reutilizáveis. Todos os arquivos funcionam também sem internet. -->
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.3" y="4.8" width="19.4" height="14.4" rx="2.3"/><path d="m3.5 6.5 8.5 6 8.5-6"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5m12-10 5 5-5 5M14.5 3l-5 18"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M21.5 11V8a2 2 0 0 0-2-2h-8L9 3.5H4a2 2 0 0 0-2 2V18a2 2 0 0 0 2 2h14.5a2 2 0 0 0 2-1.5l2-6A1.3 1.3 0 0 0 21 11H7a2 2 0 0 0-2 1.5L3 19"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3.5 15v4a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 4-8 12Q4 14 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .4A12 12 0 0 0 8.2 23.8c.6.1.8-.3.8-.6V21c-3.4.7-4.1-1.4-4.1-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.2-.2-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .1 3.3.8.8 1.3 1.9 1.3 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .4Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.5 8.3h3.2V20H4.5zm1.6-5.2a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 0 0 0-3.72ZM10 9.3V20h3.3v-5.3c0-1.5.4-2.8 2.1-2.8 1.6 0 1.8 1.2 1.8 2.8V20h3.2v-5.9c0-2.9-.6-5-3.9-5a3.6 3.6 0 0 0-3.4 1.8V9.3Z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+  </svg>
+
+  <!-- data-en e data-es contêm os textos em inglês e espanhol. A versão em português fica entre as tags. -->
+  <header class="header">
+    <div class="wrap bar">
+      <a href="#inicio" class="brand" aria-label="Kelwin Zambarda, início" data-en-aria-label="Kelwin Zambarda, home" data-es-aria-label="Kelwin Zambarda, inicio">
+        <img src="assets/marca.svg" width="67" height="37" alt="KZ">
+      </a>
+      <nav id="menu" aria-label="Navegação principal" data-en-aria-label="Main navigation" data-es-aria-label="Navegación principal">
+        <a href="#inicio" aria-current="location" data-en="Home" data-es="Inicio">Início</a>
+        <a href="#sobre"><span data-en="About me" data-es="Sobre mí">Sobre mim</span></a>
+        <a href="#projetos" data-en="Projects" data-es="Proyectos">Projetos</a>
+        <a href="#trajetoria"><span data-en="Experience" data-es="Trayectoria">Trajetória</span></a>
+      </nav>
+      <div class="header-actions">
+        <div class="languages" role="group" aria-label="Idioma" data-en-aria-label="Language" data-es-aria-label="Idioma" hidden>
+          <button type="button" data-lang="pt" lang="pt-BR" aria-label="Português" aria-pressed="true" title="Português">PT</button>
+          <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false" title="English">EN</button>
+          <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false" title="Español">ES</button>
+        </div>
+        <a href="#contato" class="btn dark contact-btn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span data-en="Contact" data-es="Contacto">Contato</span></a>
+      </div>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" hidden><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- INÍCIO | Nome, apresentação, currículo e redes sociais -->
+    <section class="hero" id="inicio" aria-labelledby="nome">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#code"/></svg><span data-en="Java Backend Developer" data-es="Desarrollador backend Java">Desenvolvedor Backend Java</span></p>
+          <h1 id="nome"><span>Kelwin</span> <span>Zambarda<span class="period">.</span></span></h1>
+          <p class="lead"
+            data-en="I build APIs with Java and Spring Boot, integrate AI into finance apps, and develop tools for community programs."
+            data-es="Desarrollo APIs con Java y Spring Boot, integro IA en aplicaciones financieras y creo herramientas para proyectos sociales.">
+            Desenvolvo APIs com Java e Spring Boot, integro IA a aplicações financeiras e crio ferramentas para projetos sociais.
+          </p>
+          <div class="actions">
+            <a class="btn orange" href="#projetos"><svg class="icon" aria-hidden="true"><use href="#folder"/></svg><span data-en="View projects" data-es="Ver proyectos">Ver projetos</span></a>
+            <a class="btn outline" href="assets/Kelwin-Zambarda-CV.pdf" download="Kelwin-Zambarda-CV.pdf"
+               data-en-href="assets/Kelwin-Zambarda-Resume.pdf" data-es-href="assets/Kelwin-Zambarda-CV-ES.pdf" data-en-download="Kelwin-Zambarda-Resume.pdf" data-es-download="Kelwin-Zambarda-CV-ES.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#download"/></svg><span data-en="Download CV" data-es="Descargar CV">Baixar currículo</span>
+            </a>
+          </div>
+          <div class="social">
+            <a href="https://github.com/kelwin0" target="_blank" rel="noopener" aria-label="GitHub de Kelwin" data-en-aria-label="Kelwin’s GitHub profile" data-es-aria-label="Perfil de Kelwin en GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/kelwin-zambarda/" target="_blank" rel="noopener" aria-label="LinkedIn de Kelwin" data-en-aria-label="Kelwin’s LinkedIn profile" data-es-aria-label="Perfil de Kelwin en LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <span class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-en="Caxias do Sul, Brazil" data-es="Caxias do Sul, Brasil">Caxias do Sul, RS</span></span>
+          </div>
+        </div>
+
+        <!-- Os elementos gráficos são independentes da foto. -->
+        <div class="art">
+          <div class="sun"></div>
+          <div class="dots"></div>
+          <svg class="orbit" viewBox="0 0 640 640" aria-hidden="true">
+            <g transform="rotate(-37 323 337)">
+              <ellipse cx="323" cy="337" rx="371" ry="132" stroke="currentColor" stroke-width="1.25" fill="none"/>
+              <circle cx="602" cy="250" r="7.5"/>
+              <circle cx="-3" cy="274" r="6.5"/>
+            </g>
+          </svg>
+          <img class="portrait" src="assets/kelwin.webp" alt="Retrato em preto e branco de Kelwin Zambarda" data-en-alt="Black-and-white portrait of Kelwin Zambarda" data-es-alt="Retrato en blanco y negro de Kelwin Zambarda" width="1254" height="1254" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <div class="stack">
+      <ul class="wrap" aria-label="Tecnologias que uso" data-en-aria-label="Technologies I use" data-es-aria-label="Tecnologías que utilizo">
+        <li><img src="assets/icons/java.svg" alt="">Java</li>
+        <li role="presentation" aria-hidden="true" class="separator"></li>
+        <li><img src="assets/icons/spring.svg" alt="">Spring Boot</li>
+        <li role="presentation" aria-hidden="true" class="separator"></li>
+        <li><img src="assets/icons/postgres.svg" alt="">PostgreSQL</li>
+        <li role="presentation" aria-hidden="true" class="separator"></li>
+        <li><img src="assets/icons/mysql.svg" alt="">MySQL</li>
+        <li role="presentation" aria-hidden="true" class="separator"></li>
+        <li><img src="assets/icons/docker.svg" alt="">Docker</li>
+        <li role="presentation" aria-hidden="true" class="separator"></li>
+        <li><img src="assets/icons/git.svg" alt="">Git</li>
+        <li role="presentation" aria-hidden="true" class="separator"></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</li>
+      </ul>
+    </div>
+
+    <!-- SOBRE MIM -->
+    <section class="wrap section about" id="sobre" aria-labelledby="sobre-titulo">
+      <figure class="photo">
+        <img src="assets/kelwin-notebook.webp" width="1536" height="1024" loading="lazy" alt="Kelwin sentado no sofá com o código aberto no notebook" data-en-alt="Kelwin sitting on a sofa with code open on his laptop" data-es-alt="Kelwin sentado en un sofá con el código abierto en su portátil">
+      </figure>
+      <div>
+        <h2 id="sobre-titulo"><span data-en="About me" data-es="Sobre mí">Sobre mim</span><span class="period">.</span></h2>
+        <p
+          data-en="I’m Kelwin, a Java backend developer. At JOCUM Caxias do Sul, I built a tool that connects the monthly dues spreadsheet to the cash ledger. It helps the team record partial payments without creating duplicate entries."
+          data-es="Soy Kelwin, desarrollador backend Java. En JOCUM Caxias do Sul, automaticé la conciliación de las cuotas mensuales con los movimientos de caja. Así, el equipo puede registrar pagos parciales sin duplicar apuntes.">
+          Sou o Kelwin, desenvolvedor backend Java. Na JOCUM Caxias do Sul, criei uma automação que conecta a planilha de mensalidades ao controle de caixa. Assim, a equipe pode registrar pagamentos parciais sem duplicar lançamentos.
+        </p>
+        <p
+          data-en="I lead development of an app for a community jiu-jitsu program. We’re building the first version around instructors’ daily routines so they can take attendance on their phones and track each student’s participation."
+          data-es="Dirijo el desarrollo de una aplicación para un proyecto social de jiu-jitsu. En la primera versión, queremos que los profesores puedan pasar lista desde el móvil y consultar la asistencia de sus alumnos.">
+          Hoje, lidero o desenvolvimento de um sistema para um projeto social de jiu-jítsu. Estamos começando pela rotina dos professores, que precisam fazer a chamada pelo celular e acompanhar a frequência das turmas.
+        </p>
+        <p
+          data-en="Before learning Java, I studied physics for one semester at the Federal University of Rio Grande do Sul (UFRGS). At home, I’m turning an old computer into a Linux server to learn more about networking and infrastructure."
+          data-es="Antes de aprender Java, cursé un semestre de Física en la Universidad Federal de Río Grande del Sur (UFRGS). En casa, estoy convirtiendo un ordenador antiguo en un servidor Linux para aprender más sobre redes e infraestructura.">
+          Antes de estudar Java, cursei um semestre de Física na UFRGS. Em casa, estou transformando um computador antigo em um servidor Linux para aprender mais sobre redes e infraestrutura.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJETOS | Cada cartão tem um resumo e uma janela com detalhes. -->
+    <section class="work section" id="projetos" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="heading-row">
+          <h2 id="work-title"><span data-en="Featured projects" data-es="Proyectos destacados">Projetos em destaque</span><span class="period">.</span></h2>
+          <a class="inline-link" href="https://github.com/kelwin0?tab=repositories" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="Public repositories" data-es="Repositorios públicos">Repositórios públicos</span></a>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="cover coins" aria-hidden="true"></div>
+            <p class="label" data-en="2nd place · ONE Hackathon" data-es="2.º puesto · Hackathon ONE">2º lugar · Hackathon ONE</p>
+            <h3>FinGuardian AI</h3>
+            <p
+              data-en="I built the expense module and integrated AI so users can log purchases in their own words."
+              data-es="Desarrollé el módulo de gastos e integré la IA para que los usuarios pudieran registrar sus compras con una frase.">
+              Desenvolvi o módulo de despesas e a integração com IA que interpreta gastos escritos em linguagem natural.
+            </p>
+            <button class="more" data-open="fin" aria-haspopup="dialog" aria-label="Ver detalhes do FinGuardian AI" data-en-aria-label="View details for FinGuardian AI" data-es-aria-label="Ver detalles de FinGuardian AI"><span data-en="View details" data-es="Ver detalles">Ver detalhes</span> <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </article>
+          <article class="card">
+            <div class="cover belt" aria-hidden="true"></div>
+            <p class="label" data-en="In development" data-es="En desarrollo">Em desenvolvimento</p>
+            <h3>Jiu-Jitsu Management</h3>
+            <p
+              data-en="I lead the architecture and backend development of a platform for managing enrollment, classes, and attendance."
+              data-es="Me encargo de la arquitectura y del backend de una plataforma para gestionar matrículas, grupos y asistencia.">
+              Lidero a arquitetura e o backend de uma plataforma para reunir matrículas, turmas e frequência dos alunos.
+            </p>
+            <button class="more" data-open="tatame" aria-haspopup="dialog" aria-label="Ver detalhes do Jiu-Jitsu Management" data-en-aria-label="View details for Jiu-Jitsu Management" data-es-aria-label="Ver detalles de Jiu-Jitsu Management"><span data-en="View details" data-es="Ver detalles">Ver detalhes</span> <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </article>
+          <article class="card">
+            <div class="cover forum" aria-hidden="true"></div>
+            <p class="label" data-en="REST API · Personal project" data-es="API REST · Proyecto personal">API REST · Projeto pessoal</p>
+            <h3>ForumHub</h3>
+            <p
+              data-en="I built a REST API for managing forum topics, with token-based authentication and MySQL storage."
+              data-es="Creé una API para gestionar los temas de un foro, con autenticación mediante tokens y almacenamiento en MySQL.">
+              Criei uma API para gerenciar tópicos de um fórum com autenticação por token e persistência em MySQL.
+            </p>
+            <button class="more" data-open="hub" aria-haspopup="dialog" aria-label="Ver detalhes do ForumHub" data-en-aria-label="View details for ForumHub" data-es-aria-label="Ver detalles de ForumHub"><span data-en="View details" data-es="Ver detalles">Ver detalhes</span> <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </article>
+        </div>
+
+        <details class="archive">
+          <summary><span data-en="More projects" data-es="Otros proyectos">Outros projetos</span> <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <article>
+            <h3>Mission Finance Manager</h3>
+            <p
+              data-en="I automated payment reconciliation with Google Apps Script and Google Sheets. Unique IDs help the team track partial payments and prevent duplicate entries."
+              data-es="Automaticé la conciliación de pagos con Google Apps Script y Google Sheets. Los identificadores únicos permiten registrar pagos parciales y evitar duplicados.">
+              Automatizei a conciliação de pagamentos com Google Apps Script e Google Sheets. O fluxo usa identificadores para evitar lançamentos repetidos e registrar pagamentos parciais.
+            </p>
+            <span class="private" data-en="Internal project" data-es="Proyecto interno">Projeto interno</span>
+          </article>
+          <article>
+            <h3>LiterAlura</h3>
+            <p
+              data-en="I built a Java catalog that queries the Gutendex API and stores books and authors in PostgreSQL. Users can search by language and time period."
+              data-es="Creé un catálogo en Java que consulta la API de Gutendex y guarda libros y autores en PostgreSQL. Permite buscar por idioma y periodo.">
+              Construí um catálogo em Java que consulta a API Gutendex e salva livros e autores no PostgreSQL para buscas por idioma e período.
+            </p>
+            <a class="inline-link" href="https://github.com/kelwin0/literalura" target="_blank" rel="noopener" aria-label="Código do LiterAlura no GitHub" data-en-aria-label="View LiterAlura on GitHub" data-es-aria-label="Ver el código de LiterAlura en GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View code" data-es="Ver código">Ver código</span></a>
+          </article>
+          <article>
+            <h3 data-en="Currency Converter" data-es="Conversor de divisas">Conversor de Moedas</h3>
+            <p
+              data-en="I used Java’s HttpClient and Gson to fetch exchange rates and convert between Brazilian reais, US dollars, and euros from the command line."
+              data-es="Utilicé HttpClient de Java y Gson para consultar tipos de cambio y convertir importes entre reales brasileños, dólares estadounidenses y euros desde la terminal.">
+              Usei o HttpClient do Java e Gson para consultar cotações e converter valores entre real, dólar e euro pelo terminal.
+            </p>
+            <a class="inline-link" href="https://github.com/kelwin0/conversor-moedas" target="_blank" rel="noopener" aria-label="Código do Conversor de Moedas no GitHub" data-en-aria-label="View Currency Converter on GitHub" data-es-aria-label="Ver el código del Conversor de divisas en GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View code" data-es="Ver código">Ver código</span></a>
+          </article>
+          <article>
+            <h3 data-en="JOCUM Caxias website" data-es="Web de JOCUM Caxias">Site da JOCUM Caxias</h3>
+            <p
+              data-en="As part of a three-person team, I built and updated responsive pages for the organization’s website using WordPress and Elementor."
+              data-es="En un equipo de tres personas, creé y actualicé páginas adaptadas a móviles y ordenadores con WordPress y Elementor.">
+              Em uma equipe de três pessoas, criei e atualizei páginas responsivas para o site institucional com WordPress e Elementor.
+            </p>
+            <a class="inline-link" href="https://jocumcaxias.com.br/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span data-en="Visit site" data-es="Visitar la web">Visitar site</span></a>
+          </article>
+        </details>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="trajetoria" class="wrap section timeline" aria-labelledby="traj-title">
+      <h2 id="traj-title"><span data-en="Experience" data-es="Trayectoria">Trajetória</span><span class="period">.</span></h2>
+      <div class="history">
+        <article>
+          <p class="date" data-en="Started in 2024" data-es="Inicio en 2024">Início em 2024</p>
+          <div><h3>JOCUM Caxias do Sul</h3>
+          <p data-en="I joined the communications team as a volunteer missionary. In 2026, I helped build the organization’s website using WordPress and Elementor." data-es="Empecé como misionero voluntario en el equipo de comunicación. En 2026 participé en el desarrollo de la web de la organización con WordPress y Elementor.">Comecei como missionário voluntário na equipe de comunicação. Em 2026, participei do desenvolvimento do site institucional com WordPress e Elementor.</p></div>
+        </article>
+        <article>
+          <p class="date">2026</p>
+          <div><h3 data-en="ONE / No Country Hackathon" data-es="Hackathon ONE y No Country">Hackathon ONE e No Country</h3>
+          <p data-en="Our team took second place with FinGuardian AI. I worked on the backend using Java 21 and Spring AI." data-es="Mi equipo obtuvo el segundo puesto con FinGuardian AI. Trabajé en el backend con Java 21 y Spring AI.">Conquistei o 2º lugar com a equipe do FinGuardian AI, trabalhando no backend com Java 21 e Spring AI.</p></div>
+        </article>
+        <article>
+          <p class="date">2026</p>
+          <div><h3>Oracle Cloud Infrastructure</h3>
+          <p data-en="Oracle Cloud Infrastructure 2025 Certified Foundations Associate, valid through June 2028." data-es="Certificación Oracle Cloud Infrastructure 2025 Certified Foundations Associate, válida hasta junio de 2028.">Certificação Oracle Cloud Infrastructure 2025 Certified Foundations Associate, válida até junho de 2028.</p></div>
+        </article>
+        <article>
+          <p class="date">2025 – 2026</p>
+          <div><h3>Oracle Next Education</h3>
+          <p data-en="I completed 348 hours of training in Java backend development with Oracle and Alura." data-es="Completé 348 horas de formación en desarrollo backend con Java, impartidas por Oracle y Alura.">Formação de 348 horas em desenvolvimento backend Java pela Oracle e Alura.</p></div>
+        </article>
+        <article>
+          <p class="date">2023</p>
+          <div><h3>UFRGS</h3>
+          <p data-en="I completed one semester of undergraduate physics with a focus on astrophysics." data-es="Cursé un semestre del grado en Física con especialización en Astrofísica.">Cursei um semestre do bacharelado em Física com ênfase em Astrofísica.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO | Atualize também os links na primeira seção. -->
+    <section id="contato" class="contact section" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title" data-en="Let’s talk" data-es="¿Hablamos?">Vamos conversar?</h2>
+        <div class="info">
+          <p
+            data-en="I’m open to backend roles and projects. I’d love to hear what your team is building."
+            data-es="Estoy abierto a ofertas de trabajo y proyectos de desarrollo backend. Cuéntame en qué está trabajando tu equipo.">
+            Estou aberto a oportunidades e projetos de backend. Me conte o que sua equipe está desenvolvendo.
+          </p>
+          <div class="email">
+            <a href="mailto:kelwinzambarda@gmail.com">kelwinzambarda@gmail.com</a>
+            <button class="copy" aria-label="Copiar e-mail" data-en-aria-label="Copy email address" data-es-aria-label="Copiar correo electrónico" title="Copiar e-mail" data-en-title="Copy email address" data-es-title="Copiar correo electrónico" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+            <span class="notice" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="#inicio" class="inline-link" data-en="Back to top" data-es="Volver al inicio">Voltar ao início</a>
+      <span>© <span id="year">2026</span> Kelwin Zambarda</span>
+      <div>
+        <a href="https://github.com/kelwin0" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/kelwin-zambarda/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detalhes dos três projetos principais -->
+  <dialog id="fin" aria-labelledby="fin-title">
+    <form method="dialog"><button class="close" aria-label="Fechar detalhes" data-en-aria-label="Close project details" data-es-aria-label="Cerrar detalles del proyecto"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+    <div class="cover coins"></div>
+    <div class="body">
+      <p class="label" data-en="2nd place · ONE / No Country Hackathon" data-es="2.º puesto · Hackathon ONE / No Country">2º lugar · Hackathon ONE / No Country</p>
+      <h2 id="fin-title">FinGuardian AI</h2>
+      <p
+        data-en="How can someone log a purchase without filling out a form? At the hackathon, our team built a personal finance app. I connected the expense module to an AI service that interprets everyday language."
+        data-es="¿Cómo registrar una compra sin rellenar varios campos? En el hackathon creamos una aplicación de finanzas personales. Me encargué de conectar el módulo de gastos con un servicio de IA que interpreta texto en lenguaje natural.">
+        Como registrar uma compra sem preencher vários campos? No hackathon, nossa equipe criou uma plataforma de finanças pessoais. Minha parte foi conectar o módulo de despesas ao processamento de texto com IA.
+      </p>
+      <h3 data-en="An example" data-es="Ejemplo de uso">Um exemplo de uso</h3>
+      <p
+        data-en="When someone types “Gastei 50 reais no mercado” (“I spent 50 reais at the grocery store”), the app identifies an expense and extracts the amount and category."
+        data-es="Al recibir «Gastei 50 reais no mercado» («He gastado 50 reales en el supermercado»), la aplicación identifica un gasto y extrae el importe y la categoría.">
+        Ao receber “Gastei 50 reais no mercado”, o sistema interpreta a frase como uma despesa e separa o valor e a categoria para o registro.
+      </p>
+      <h3 data-en="My contribution" data-es="Mi aportación">Minha contribuição</h3>
+      <p
+        data-en="I used Spring AI to connect to the OpenAI API, wrote the logic that turns the response into structured data, and tested how the application interprets the results."
+        data-es="Utilicé Spring AI para conectar la aplicación con la API de OpenAI. Desarrollé la lógica que convierte la respuesta en datos estructurados y escribí pruebas para verificar la interpretación.">
+        Integrei o Spring AI à API da OpenAI e criei a lógica que transforma a resposta em dados estruturados. Também escrevi testes para validar essa interpretação.
+      </p>
+      <p class="tech">Java 21 · Spring Boot · Spring AI · PostgreSQL · Flyway · Docker</p>
+      <a class="btn dark" href="https://github.com/No-Country-simulation/S01-BR-G9-TEAM-08" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="Team repository" data-es="Código del equipo">Código da equipe</span></a>
+    </div>
+  </dialog>
+  <dialog id="tatame" aria-labelledby="tatame-title">
+    <form method="dialog"><button class="close" aria-label="Fechar detalhes" data-en-aria-label="Close project details" data-es-aria-label="Cerrar detalles del proyecto"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+    <div class="cover belt"></div>
+    <div class="body">
+      <p class="label" data-en="In development" data-es="En desarrollo">Em desenvolvimento</p>
+      <h2 id="tatame-title">Jiu-Jitsu Management</h2>
+      <p
+        data-en="Instructors in a community jiu-jitsu program teach classes across several locations. We want them to be able to take attendance on their phones and give students access to their own schedules and attendance records."
+        data-es="Los profesores de un proyecto social de jiu-jitsu dan clase en varias sedes. Queremos que puedan pasar lista desde el móvil y que cada alumno pueda consultar sus horarios y su asistencia.">
+        Os professores de um projeto social precisam acompanhar alunos de diferentes turmas e polos. Nossa meta é permitir que façam a chamada pelo celular e que cada aluno consulte seus horários e sua frequência.
+      </p>
+      <h3 data-en="My role on the two-person team" data-es="Mi papel en el equipo de dos personas">Meu papel na dupla</h3>
+      <p
+        data-en="I work with the program leaders to understand enrollment rules, organize tasks, and mentor my teammate. I’m responsible for the architecture, database, and API."
+        data-es="Hablo con los responsables del proyecto para definir los requisitos de matrícula, organizo las tareas y oriento a mi compañero. Me encargo de la arquitectura, la base de datos y la API.">
+        Converso com a liderança do projeto para entender as regras de matrícula, organizo as tarefas e oriento meu colega. Sou responsável pela arquitetura, pelo banco de dados e pela API.
+      </p>
+      <h3 data-en="Current progress" data-es="Estado actual">Etapa atual</h3>
+      <p
+        data-en="I set up PostgreSQL locally with Docker and started configuring the backend. We plan to include enrollment and attendance screens in the first release."
+        data-es="Configuré PostgreSQL en un entorno local con Docker y empecé a preparar el backend. La primera versión prevista incluirá las pantallas de matrícula y control de asistencia.">
+        Estruturei o ambiente local do PostgreSQL com Docker e iniciei a configuração do backend. As telas e os fluxos de matrícula e chamada fazem parte da primeira versão planejada.
+      </p>
+      <p class="tech">Java 21 · Spring Boot · PostgreSQL · Docker · React · TypeScript</p>
+      <strong data-en="Private repository" data-es="Repositorio privado">Repositório privado</strong>
+    </div>
+  </dialog>
+  <dialog id="hub" aria-labelledby="hub-title">
+    <form method="dialog"><button class="close" aria-label="Fechar detalhes" data-en-aria-label="Close project details" data-es-aria-label="Cerrar detalles del proyecto"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+    <div class="cover forum"></div>
+    <div class="body">
+      <p class="label" data-en="REST API · Oracle Next Education" data-es="API REST · Oracle Next Education">API REST · Oracle Next Education</p>
+      <h2 id="hub-title">ForumHub</h2>
+      <p
+        data-en="I built an API to create, list, retrieve, update, and delete forum topics as part of my Java backend training."
+        data-es="Desarrollé una API para crear, listar, consultar, editar y eliminar temas de un foro como parte de mi formación en desarrollo backend con Java.">
+        Desenvolvi uma API para criar, listar, consultar, editar e excluir tópicos de um fórum. O projeto fez parte da minha formação em backend Java.
+      </p>
+      <h3 data-en="How it works" data-es="Cómo funciona">Como funciona</h3>
+      <p><span data-en="Users sign in through" data-es="El usuario inicia sesión mediante">A aplicação autentica o usuário em</span> <code>POST /login</code><span data-en=". With the JWT, the client can list topics with" data-es=". Con el token JWT, el cliente puede consultar los temas mediante">. Com o token JWT, o cliente pode consultar os tópicos em</span> <code>GET /topicos</code> <span data-en="or start a discussion with" data-es="o abrir un debate mediante">ou criar uma discussão em</span> <code>POST /topicos</code>.</p>
+      <h3 data-en="Data storage" data-es="Persistencia de datos">Persistência</h3>
+      <p
+        data-en="I used Spring Data JPA to map application data to MySQL tables and Flyway to version database changes."
+        data-es="Utilicé Spring Data JPA para guardar los datos de la aplicación en MySQL y Flyway para gestionar las versiones del esquema de la base de datos.">
+        Usei Spring Data JPA para mapear os dados da aplicação no MySQL e Flyway para versionar as mudanças no banco.
+      </p>
+      <p class="tech">Java · Spring Boot · Spring Security · JWT · MySQL · Flyway</p>
+      <a class="btn dark" href="https://github.com/kelwin0/forumhub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View on GitHub" data-es="Ver código en GitHub">Ver código no GitHub</span></a>
+    </div>
+  </dialog>
+</body>
+</html>
